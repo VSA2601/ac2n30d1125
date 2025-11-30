@@ -1,0 +1,16 @@
+<html>
+    <body>
+        <h2>JavaScript Array Methods</h2>
+        <h2>join() and pop()</h2>
+        <p>The join() element joins the array elemnts into a string and the pop() removes the last element from the array.</p>
+        <p id="myjoin"></p>
+        <p id="myfirstpop"></p>
+        <p id="mysecondpop"></p>
+        <script>
+            var fruits = ["Banana", "Apple", "Mango", "Orange"];
+            document.getElementById("myjoin").innerHTML = fruits.join("*");
+            document.getElementById("myfirstpop").innerHTML = fruits.pop();
+            document.getElementById("mysecondpop").innerHTML = fruits;
+        </script>
+    </body>
+</html>
